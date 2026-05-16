@@ -1,0 +1,21 @@
+.shows-table td {
+  white-space: nowrap;
+}
+
+.shows-count {
+  padding: 0.75rem 1rem;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 640px) {
+  .shows-table {
+    font-size: 0.8rem;
+  }
+
+  .shows-table th,
+  .shows-table td {
+    padding: 0.5rem 0.65rem;
+  }
+}

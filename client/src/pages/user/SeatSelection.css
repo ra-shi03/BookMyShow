@@ -1,0 +1,81 @@
+.seat-selection-page .back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.seat-header {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.show-info {
+  color: var(--color-text-muted);
+  margin-top: 0.35rem;
+}
+
+.lock-timer {
+  margin-top: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: rgba(234, 179, 8, 0.15);
+  border: 1px solid var(--color-locked-border);
+  border-radius: 8px;
+  color: #fde047;
+  font-size: 0.9rem;
+}
+
+.booking-panel {
+  margin-top: 1.5rem;
+  max-width: 640px;
+  margin-left: auto;
+  margin-right: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.booking-summary {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.booking-total {
+  font-size: 1.15rem;
+}
+
+.book-btn {
+  width: 100%;
+  padding: 0.85rem !important;
+  font-size: 1rem !important;
+}
+
+.book-hint {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+@media (min-width: 640px) {
+  .booking-panel {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .booking-summary {
+    flex: 1;
+  }
+
+  .book-btn {
+    width: auto;
+    min-width: 160px;
+  }
+
+  .book-hint {
+    width: 100%;
+  }
+}

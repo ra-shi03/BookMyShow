@@ -1,0 +1,82 @@
+.movie-detail .back-link {
+  display: inline-block;
+  margin-bottom: 1rem;
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+}
+
+.movie-detail .back-link:hover {
+  color: var(--color-primary);
+}
+
+.movie-detail-card {
+  margin-bottom: 2rem;
+}
+
+.movie-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 0.75rem 0 1rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.movie-description {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.movie-cast {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.section-title {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.show-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .movie-detail-meta {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .show-list {
+    grid-template-columns: 1fr;
+  }
+
+  .show-card {
+    padding: 1rem;
+  }
+}
+
+.show-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.show-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.show-time {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.show-seats {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}

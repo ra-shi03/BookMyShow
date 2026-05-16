@@ -1,0 +1,48 @@
+.movie-filters {
+  margin-bottom: 1.5rem;
+}
+
+.movie-filters-row {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 1rem;
+}
+
+.movie-filters .form-group {
+  margin-bottom: 0;
+}
+
+.filter-movie-select {
+  margin-top: 1rem;
+}
+
+.filter-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.btn-sm {
+  padding: 0.45rem 0.9rem !important;
+  font-size: 0.85rem !important;
+}
+
+@media (max-width: 900px) {
+  .movie-filters-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .filter-search {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 640px) {
+  .movie-filters-row {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-actions .btn {
+    width: 100%;
+  }
+}
